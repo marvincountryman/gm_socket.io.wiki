@@ -1,5 +1,3 @@
-# Objects
-
 ## Client
 ##### Client:on(event_name, callback)
 - ```event_name``` (*string*) [Event names](https://github.com/marvincountryman/gm_socket.io/wiki/Events#client-events)
