@@ -1,4 +1,3 @@
-# Global Table
 
 ## io
 ##### version (*string*)
