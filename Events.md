@@ -1,5 +1,3 @@
-# Events
-
 ## Client Events
 ##### "error"
 
